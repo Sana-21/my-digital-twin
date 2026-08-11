@@ -1,0 +1,7 @@
+I’m a Software Engineer passionate about building digital solutions
+with a solid foundation in both frontend and backend development.
+I have strong knowledge of React, Vue, Node.js, Laravel, and
+database systems. I also have a background in content writing that
+sharpens my communication and creativity.
+I believe in hard work, continuous learning, and I’m actively seeking
+opportunities to grow and contribute as a developer.
